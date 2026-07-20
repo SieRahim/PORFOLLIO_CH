@@ -1,0 +1,29 @@
+// navbar.component.scss
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #1a1a2e;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  .logo {
+    color: #e94560;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+
+    a {
+      color: white;
+      text-decoration: none;
+      &:hover { color: #e94560; }
+    }
+  }
+}
